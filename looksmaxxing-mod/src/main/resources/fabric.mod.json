@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "looksmaxxing_mod",
+  "version": "${version}",
+  "name": "Looksmaxxing Mod",
+  "description": "A satirical mod about the looksmaxxing internet trend. Includes cosmetic surgery, tier systems, and Euphoria-style ragdoll physics.",
+  "authors": [
+    "You"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.looksmaxxing.LooksmaxxingMod"
+    ]
+  },
+  "mixins": [
+    "looksmaxxing.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

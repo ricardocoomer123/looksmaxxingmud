@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "looksmaxxing:item/hammer_of_doom"
+  }
+}
